@@ -1,0 +1,7 @@
+Flask==3.0.0
+flask-cors==4.0.0
+flask-jwt-extended==4.6.0
+pandas==2.1.4
+numpy==1.26.2
+werkzeug==3.0.1
+gunicorn==21.2.0
